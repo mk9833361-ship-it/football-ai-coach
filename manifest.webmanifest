@@ -1,0 +1,17 @@
+{
+  "name": "FOOTBALL AI - مدربك الشخصي",
+  "short_name": "Football AI",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#07130f",
+  "theme_color": "#081713",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
